@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/WhatsApp/static/css/main.254e2dcf.css",
+    "main.js": "/WhatsApp/static/js/main.be83293a.js",
+    "static/js/453.5ddd9600.chunk.js": "/WhatsApp/static/js/453.5ddd9600.chunk.js",
+    "index.html": "/WhatsApp/index.html",
+    "main.254e2dcf.css.map": "/WhatsApp/static/css/main.254e2dcf.css.map",
+    "main.be83293a.js.map": "/WhatsApp/static/js/main.be83293a.js.map",
+    "453.5ddd9600.chunk.js.map": "/WhatsApp/static/js/453.5ddd9600.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.254e2dcf.css",
+    "static/js/main.be83293a.js"
+  ]
+}
