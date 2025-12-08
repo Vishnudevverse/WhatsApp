@@ -1,7 +1,11 @@
+.foot{
+    position: sticky;
+    bottom: 0;
+}
 .foot ul{
     list-style-type: None;
     display: flex;
-    position: sticky;
+    /* position: sticky; */
     left: 0;
     bottom: 0;
     right: 0;
