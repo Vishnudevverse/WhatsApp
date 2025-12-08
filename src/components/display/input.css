@@ -4,7 +4,9 @@
     right: 0;
     display: flex;
     padding: 10px;
+    height: 2em;
     justify-content: space-around;
+    align-items: center;
 }
 
 .chatinput input {
